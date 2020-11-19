@@ -1,3 +1,4 @@
+import utils.session
 from PyQt5 import QtCore, QtGui, QtWidgets
 from pages.homepage import HomePage,TaskTab
 from pages.createdialog import CreateDialog
@@ -6,7 +7,7 @@ from pages.proxiespage import ProxiesPage
 from pages.settingspage import SettingsPage
 from pages.pollbrowser import PollBrowserDialog
 import images.images, sys, os, settings
-
+from notifications import NotificationHandler
 def no_abort(a, b, c):
     sys.__excepthook__(a, b, c)
 sys.excepthook = no_abort
