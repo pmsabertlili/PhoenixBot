@@ -1,3 +1,4 @@
+import utils.session
 from theming.styles import globalStyles
 from PyQt5 import QtCore, QtGui, QtWidgets
 from pages.homepage import HomePage, TaskTab
