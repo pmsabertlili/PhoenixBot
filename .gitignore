@@ -9,7 +9,6 @@ data/tasks.json
 data/vault.json
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -18,3 +17,5 @@ env.bak/
 venv.bak/
 # OSX
 .DS_Store
+config.bat
+node_modules
