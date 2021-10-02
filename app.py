@@ -1,4 +1,5 @@
 
+import utils.session
 import sys, os, settings
 try:
     from theming.styles import globalStyles
