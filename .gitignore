@@ -8,7 +8,6 @@ debug.log
 # IDEs
 .idea/
 # Environments
-.env
 .venv
 env/
 venv/
@@ -23,3 +22,5 @@ selenium/*
 *.exe
 *.log
 output/*
+config.bat
+node_modules
